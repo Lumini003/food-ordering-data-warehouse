@@ -1,0 +1,8 @@
+CREATE DATABASE FoodOrderingOLTP;
+GO
+
+CREATE DATABASE FoodOrderingDW;
+GO
+
+USE FoodOrderingDW;
+GO
